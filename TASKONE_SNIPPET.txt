@@ -1,0 +1,40 @@
+﻿  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-03-03T20:03:35.837+05:30  INFO 27340 --- [           main] com.jpmc.midascore.TaskOneTests          : Starting TaskOneTests using Java 17.0.12 with PID 27340 (started by Fareeha in C:\projects\forage-midas)
+2026-03-03T20:03:35.837+05:30  INFO 27340 --- [           main] com.jpmc.midascore.TaskOneTests          : No active profile set, falling back to 1 default profile: "default"
+2026-03-03T20:03:36.608+05:30  INFO 27340 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-03T20:03:36.667+05:30  INFO 27340 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 52 ms. Found 1 JPA repository interface.
+2026-03-03T20:03:37.296+05:30  INFO 27340 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-03T20:03:37.507+05:30  INFO 27340 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:83c9b4fc-1b16-4ccb-9d89-7200e37d07dd user=SA
+2026-03-03T20:03:37.507+05:30  INFO 27340 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-03T20:03:37.567+05:30  INFO 27340 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-03T20:03:37.632+05:30  INFO 27340 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-03-03T20:03:37.679+05:30  INFO 27340 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-03-03T20:03:37.989+05:30  INFO 27340 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-03T20:03:38.887+05:30  INFO 27340 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-03T20:03:38.935+05:30  INFO 27340 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-03T20:03:39.461+05:30  WARN 27340 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-03T20:03:39.854+05:30  INFO 27340 --- [           main] com.jpmc.midascore.TaskOneTests          : Started TaskOneTests in 4.336 seconds (process running for 5.369)
+2026-03-03T20:03:42.351+05:30  INFO 27340 --- [           main] com.jpmc.midascore.TaskOneTests          : ----------------------------------------------------------
+2026-03-03T20:03:42.351+05:30  INFO 27340 --- [           main] com.jpmc.midascore.TaskOneTests          : ----------------------------------------------------------
+2026-03-03T20:03:42.351+05:30  INFO 27340 --- [           main] com.jpmc.midascore.TaskOneTests          : ----------------------------------------------------------
+2026-03-03T20:03:42.351+05:30  INFO 27340 --- [           main] com.jpmc.midascore.TaskOneTests          : Congrats! It looks like your application booted without issue
+2026-03-03T20:03:42.351+05:30  INFO 27340 --- [           main] com.jpmc.midascore.TaskOneTests          : submit the following output to complete the task (include begin and end output denotations)
+2026-03-03T20:03:42.351+05:30  INFO 27340 --- [           main] com.jpmc.midascore.TaskOneTests          : 
+---begin output ---
+1142725631254665682354316777216387420489
+---end output ---
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.271 s -- in com.jpmc.midascore.TaskOneTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  10.306 s
+[INFO] Finished at: 2026-03-03T20:03:42+05:30
+[INFO] ------------------------------------------------------------------------
